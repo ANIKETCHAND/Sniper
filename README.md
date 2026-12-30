@@ -42,6 +42,20 @@ sudo ./uninstall.sh
 
 (Or `./uninstall.sh` on Alpine Linux and Termux.)
 
+### Windows (System Installer)
+
+Run PowerShell as **Administrator**:
+
+```powershell
+.\windows_install.ps1
+```
+
+To uninstall:
+
+```powershell
+.\windows_uninstall.ps1
+```
+
 ### Windows / Manual Virtual Environment
 
 ```powershell
@@ -95,6 +109,8 @@ sniper/
 ├── sniper.py               # CLI entrypoint
 ├── install.sh              # Linux / Alpine / Termux / macOS installer
 ├── uninstall.sh            # Linux / Alpine / Termux / macOS uninstaller
+├── windows_install.ps1     # Windows PowerShell installer
+├── windows_uninstall.ps1   # Windows PowerShell uninstaller
 ├── requirements.txt
 ├── config/
 │   ├── version             # v4.3.1
