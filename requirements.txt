@@ -1,0 +1,6 @@
+colorama
+requests
+selenium
+webdriver-manager
+flask
+PySocks
